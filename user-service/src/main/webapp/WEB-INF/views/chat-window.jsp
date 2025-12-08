@@ -51,14 +51,8 @@
 	</div>
 
 	<script>
-		var senderId = $
-		{
-			senderId
-		};
-		var receiverId = $
-		{
-			receiverId
-		};
+	var senderId = ${senderId};
+	var receiverId = ${receiverId};
 
 		var socket = new SockJS("http://localhost:8086/chat-websocket");
 
